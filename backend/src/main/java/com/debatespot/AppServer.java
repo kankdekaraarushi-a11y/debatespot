@@ -17,7 +17,7 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = "http://localhost:5500", allowCredentials = "true")
+@CrossOrigin(origins = "${FRONTEND_URL:http://localhost:5500}", allowCredentials = "true")
 public class AppServer {
   private final Database database;
   private final AIService aiService;
