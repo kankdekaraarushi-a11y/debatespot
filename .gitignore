@@ -1,0 +1,21 @@
+# Java build output
+backend/out/
+backend/target/
+*.class
+
+# Dependencies and IDE files
+backend/lib/*.jar
+.idea/
+.vscode/
+
+# Local secrets
+.env
+backend/config/local.properties
+backend/config/application.properties
+*.log
+
+# Local Maven installation
+backend/tools/backend/.tools/
+
+backend/tools/
+backend/.tools/

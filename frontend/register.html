@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register | Debate Spot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span>DEBATE SPOT</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <span data-auth-links></span>
+      </div>
+      <button class="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+    </div>
+  </nav>
+  <main class="auth-wrap">
+    <form class="card auth-card" id="registerForm" novalidate>
+      <h1>Create your account</h1>
+      <p class="subtitle">Join a thoughtful student community.</p>
+      <div class="field">
+        <label for="username">Username</label>
+        <input class="input" id="username" autocomplete="username" maxlength="50" placeholder="Choose a username">
+      </div>
+      <div class="field">
+        <label for="fullName">Full name</label>
+        <input class="input" id="fullName" autocomplete="name" maxlength="100" placeholder="Your name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input class="input" id="email" type="email" autocomplete="email" placeholder="you@example.com">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input class="input" id="password" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+      </div>
+      <div class="field">
+        <label for="confirmPassword">Confirm password</label>
+        <input class="input" id="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again">
+      </div>
+      <div class="form-message" id="registerMessage" role="status" aria-live="polite"></div>
+      <button class="btn btn-primary" type="submit"><span class="loader"></span><span class="btn-label">Create account</span></button>
+      <p class="subtitle" style="margin:16px 0 0;text-align:center">Already registered? <a href="login.html">Login</a></p>
+    </form>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+db.url=jdbc:mysql://localhost:3306/debate_spot?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=${DB_PASSWORD}
+server.port=8080
+ai.api.url=https://api.openai.com/v1/chat/completions
+ai.api.key=${OPENAI_API_KEY:}
+ai.model=gpt-4o-mini

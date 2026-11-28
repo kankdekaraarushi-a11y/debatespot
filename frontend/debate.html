@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Debate Room | Debate Spot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span>DEBATE SPOT</a>
+      <div class="nav-links">
+        <a href="topics.html">Topics</a>
+        <a href="dashboard.html">Dashboard</a>
+        <span data-auth-links></span>
+      </div>
+      <button class="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+    </div>
+  </nav>
+  <main class="container debate-page">
+    <header class="room-head">
+      <div>
+        <span class="tag" id="debateCategory">Category</span>
+        <h1 id="debateTopic">Loading debate...</h1>
+        <div class="status status-upcoming" id="debateStatus">UPCOMING</div>
+      </div>
+      <div class="timer-panel">
+        <div>TIME REMAINING</div>
+        <div class="timer" id="debateTimer" role="timer" aria-live="off">--:--</div>
+      </div>
+    </header>
+    <div class="debate-actions">
+      <button class="btn btn-primary" type="button" onclick="startDebate()">Start Debate</button>
+      <button class="btn btn-danger" type="button" onclick="endDebate()">End Debate</button>
+      <a class="btn btn-secondary" id="summaryLink" href="#" onclick="this.href='summary.html?id='+new URLSearchParams(location.search).get('id')">View Summary</a>
+    </div>
+    <div class="sides">
+      <section class="card side" aria-label="Arguments in favor">
+        <h2>FOR</h2>
+        <div id="forArguments"><div class="empty">Loading arguments...</div></div>
+      </section>
+      <section class="card side against" aria-label="Arguments against">
+        <h2>AGAINST</h2>
+        <div id="againstArguments"><div class="empty">Loading arguments...</div></div>
+      </section>
+    </div>
+    <form class="card argument-form" id="argumentForm">
+      <h3>Make your case</h3>
+      <div class="field">
+        <label for="argumentSide">Choose your side</label>
+        <select id="argumentSide">
+          <option value="">Select side</option>
+          <option value="FOR">FOR</option>
+          <option value="AGAINST">AGAINST</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="argumentText">Your argument</label>
+        <textarea id="argumentText" rows="4" placeholder="Write a clear and respectful argument..."></textarea>
+      </div>
+      <label class="toggle"><input type="checkbox" id="anonymousMode"> Post anonymously</label>
+      <div class="form-message" id="argumentMessage" role="status" aria-live="polite"></div>
+      <button class="btn btn-primary" type="submit"><span class="loader"></span><span class="btn-label">Post argument</span></button>
+    </form>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/debate.js"></script>
+</body>
+</html>

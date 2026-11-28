@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard | Debate Spot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span>DEBATE SPOT</a>
+      <div class="nav-links">
+        <a href="topics.html">Topics</a>
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+        <span data-auth-links></span>
+      </div>
+      <button class="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+    </div>
+  </nav>
+  <main class="container section dashboard-page">
+    <h1 class="section-title" id="welcomeName">Welcome</h1>
+    <p class="section-subtitle">Your debate activity at a glance.</p>
+    <div class="stats">
+      <article class="card stat"><strong id="totalCount">0</strong><p>Total debates</p></article>
+      <article class="card stat"><strong id="activeCount">0</strong><p>Active debates</p></article>
+      <article class="card stat"><strong id="completedCount">0</strong><p>Completed debates</p></article>
+      <article class="card stat"><strong>0</strong><p>Arguments posted</p></article>
+    </div>
+    <h2 class="section-title" style="margin-top:38px;font-size:24px">Recent debates</h2>
+    <div id="recentDebates"><div class="empty">Loading activity...</div></div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Topics | Debate Spot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span>DEBATE SPOT</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html" aria-current="page">Topics</a>
+        <span data-auth-links></span>
+      </div>
+      <button class="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+    </div>
+  </nav>
+  <main class="container section topics-page">
+    <h1 class="section-title">Explore debate topics</h1>
+    <p class="section-subtitle">Find a subject that matters to you and choose a side.</p>
+    <div class="toolbar">
+      <input class="input search" id="topicSearch" type="search" aria-label="Search topics" placeholder="Search topics...">
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="">All categories</option>
+        <option>Technology</option>
+        <option>Education</option>
+        <option>Social Media</option>
+        <option>Environment</option>
+        <option>Science</option>
+        <option>Society</option>
+      </select>
+    </div>
+    <div class="topics-grid" id="topicsGrid"><div class="empty">Loading topics...</div></div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/topics.js"></script>
+</body>
+</html>
